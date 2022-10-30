@@ -1,1 +1,1 @@
-Welcome to the 4399-on-vscode wiki!
+欢迎来到 4399 on VSCode Wiki!
