@@ -1,0 +1,38 @@
+## 简介
+
+HTML 代码片段会被 [4399 on vscode](https://github.com/dsy4567/4399-on-vscode) 注入 `<head>` 元素里, 用来优化游戏体验, 以及为 4399 on VSCode 添加新功能。
+
+## 快速上手
+
+```html
+
+<script>
+// 版权声明
+/*
+
+XXX LICENSE
+
+Copyright (c) <year> <your name>
+
+balalalalalalalalalala...
+
+*/
+
+    fetch("/_4ov/openUrl/https://www.4399.com/"); // 打开链接
+    fetch("/_4ov/openUrl/https://www.4399.com/flash/114514.htm"); // 直接启动游戏
+    open("https://www.4399.com/"); // 4399 on vscode 已经帮你重写了这个函数, 等效于 fetch("/_4ov/openUrl/https://www.4399.com/")
+
+    // 跨域代理（4399.com 域默认不会带上 cookie）, 仅 HTTPS 协议，支持所有请求方法（GET、POST 等）
+    fetch("/_4ov/proxy/https://www.4399.com/");
+
+    document.cookie // 已登录用户的 cookie
+
+    // 更多接口请参考 https://github.com/dsy4567/4399-on-vscode/wiki/本地服务器相关
+</script>
+<style>
+    .myDiv{
+        color: #66ccff;
+    }
+</style>
+
+```
