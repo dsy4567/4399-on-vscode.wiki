@@ -4,7 +4,7 @@
 
 [下载 HTML 代码片段](https://dsy4567.github.io/4ov-scripts/download.html)
 
-[FAQ](../FAQ)
+[FAQ](./FAQ)
 
 ## 给开发者看的
 
