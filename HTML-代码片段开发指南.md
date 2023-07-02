@@ -41,7 +41,7 @@ balalalalalalalalalala...
 
 ## 发布
 
-1. fork [这个](https://github.com/dsy4567/4399-on-vscode)仓库；
+1. fork [这个](https://github.com/dsy4567/4ov-scripts)仓库；
 2. 在仓库根目录下创建一个文件夹, 名字随便（尽量不要包含空格或特殊字符）；
 3. 在这个文件夹里创建 `LICENSE`, `README.md`, `<dir-name>.html` 以及其他必要的文件；
 4. 修改根目录下的 `download.html`；
