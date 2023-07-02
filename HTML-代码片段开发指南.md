@@ -39,3 +39,11 @@ balalalalalalalalalala...
 
 将以上代码保存到 `<主目录>/.4ov-data/html-scripts/` 文件夹下，文件后缀名为 `.html`，然后打开 VSCode 设置页，在搜索框中输入 `@id:4399-on-vscode.scripts` 并修改设置。
 
+## 发布
+
+1. fork [这个](https://github.com/dsy4567/4399-on-vscode)仓库；
+2. 在仓库根目录下创建一个文件夹, 名字随便（尽量不要包含空格或特殊字符）；
+3. 在这个文件夹里创建 `LICENSE`, `README.md`, `<dir-name>.html` 以及其他必要的文件；
+4. 修改根目录下的 `download.html`；
+5. 提交 PR, 等待合并。
+
