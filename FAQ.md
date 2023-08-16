@@ -8,6 +8,18 @@
 - 杀死占用本地服务器端口（默认为 `44399`）的进程
 - 重启远程开发环境
 
+## 在 GitHub Codespaces 上是否可以将本地服务器端口（默认为 44399）的可见性设为公开
+
+不建议设为公开，参见 <https://github.com/dsy4567/4399-on-vscode/wiki/远程开发相关#安全>
+
+## 无法使用 `<公网IP:本地服务器端口>` 访问本地服务器
+
+参见 <https://github.com/dsy4567/4399-on-vscode/wiki/远程开发相关#从外部访问>
+
+## [code-server](https://github.com/coder/code-server) 下游戏无法加载
+
+参见 <https://github.com/dsy4567/4399-on-vscode/wiki/远程开发相关#code-server-的端口转发功能>
+
 ## 玩游戏是否会受到防沉迷限制
 
 目前不会受到限制，但 4399 on VSCode 没有明显针对防沉迷的代码。理论上 4399 可以通过在前后端检验用户身份来施加防沉迷限制。
