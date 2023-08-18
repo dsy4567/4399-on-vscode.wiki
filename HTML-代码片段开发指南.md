@@ -30,10 +30,10 @@ balalalalalalalalalala...
     fetch("/_4ov/confirm?reason=某个游戏想要balala")
         .then(res => {
             if (res.status == 403) {
-                 // 已拒绝
+                // 已拒绝
             }
             else if (res.status == 200) {
-                 // 已同意
+                // 已同意
             } else {
                 // 旧版不支持此接口
             }
@@ -53,7 +53,7 @@ balalalalalalalalalala...
 
 ```
 
-参考并编辑以上代码并保存到 `<主目录>/.4ov-data/html-scripts/` 文件夹下，文件后缀名为 `.html`，然后打开 VSCode 设置页，在搜索框中输入 `@id:4399-on-vscode.htmlScripts` 并修改设置。
+参考并编辑以上代码，再保存到 `<主目录>/.4ov-data/html-scripts/` 文件夹下，文件后缀名为 `.html`，然后打开 VSCode 设置页，在搜索框中输入 `@id:4399-on-vscode.htmlScripts` 并修改设置。
 
 ## 发布
 
