@@ -37,7 +37,7 @@ balalalalalalalalalala...
 
 ```
 
-将以上代码保存到 `<主目录>/.4ov-data/html-scripts/` 文件夹下，文件后缀名为 `.html`，然后打开 VSCode 设置页，在搜索框中输入 `@id:4399-on-vscode.scripts` 并修改设置。
+将以上代码保存到 `<主目录>/.4ov-data/html-scripts/` 文件夹下，文件后缀名为 `.html`，然后打开 VSCode 设置页，在搜索框中输入 `@id:4399-on-vscode.htmlScripts` 并修改设置。
 
 ## 发布
 
