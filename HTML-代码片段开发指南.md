@@ -22,7 +22,7 @@ balalalalalalalalalala...
     fetch("/_4ov/openUrl/https://www.4399.com/flash/114514.htm"); // 直接启动游戏
     open("https://www.4399.com/"); // 4399 on vscode 已经帮你重写了这个函数, 等效于 fetch("/_4ov/openUrl/https://www.4399.com/")
 
-    // 跨域代理（4399.com 域默认不会带上 cookie）, 仅 HTTPS 协议，支持所有请求方法（GET、POST 等）
+    // 跨域代理（4399.com 域默认不会带上 cookie）, 强制 HTTPS 协议，支持所有请求方法（GET、POST 等）
     fetch("/_4ov/proxy/https://www.4399.com/");
 
     document.cookie // 已登录用户的 cookie
