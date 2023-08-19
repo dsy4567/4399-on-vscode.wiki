@@ -58,7 +58,7 @@ balalalalalalalalalala...
 ## 发布
 
 1. fork [这个](https://github.com/dsy4567/4ov-scripts)仓库；
-2. 在仓库根目录下创建一个文件夹, 名字随便（尽量不要包含空格或特殊字符）；
+2. 在仓库根目录下创建一个文件夹, 文件夹名只能由数字、小写字母、连字符 `-` 组成；
 3. 在这个文件夹里创建 `README.md`, `<dir-name>.html` 以及其他必要的文件；
 4. 修改根目录下的 `download.html`；
 5. 提交 PR, 等待合并。
