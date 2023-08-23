@@ -49,12 +49,12 @@ balalalalalalalalalala...
             // 网络错误
         });
 
-    h5api // 大部分 h5 小游戏支持，详见 https://open.4399.cn/console/doc#/h5mini/api/base
+    h5api // 4399 h5 小游戏 api，少数游戏不支持，详见 https://open.4399.cn/console/doc#/h5mini/api/base
 
     // 更多接口请参考 https://github.com/dsy4567/4399-on-vscode/wiki/本地服务器相关
 </script>
 <style>
-    .myDiv{
+    .myDiv {
         color: #66ccff;
     }
 </style>
