@@ -31,7 +31,7 @@ balalalalalalalalalala...
     // 跨域代理（4399.com 域默认不会带上 cookie）, 强制 HTTPS 协议，支持所有请求方法（GET、POST 等）
     fetch("/_4ov/proxy/https://www.4399.com/");
 
-    document.cookie // 已登录用户的 cookie
+    document.cookie // 已登录用户的 cookie，非 h5 小游戏场景下即使登录也为空
 
     fetch("/_4ov/confirm?reason=某个游戏想要balala")
         .then(res => {
@@ -49,7 +49,7 @@ balalalalalalalalalala...
             // 网络错误
         });
 
-    h5api // 仅部分 h5 小游戏支持，详见 https://open.4399.cn/console/doc#/h5mini/api/base
+    h5api // 大部分 h5 小游戏支持，详见 https://open.4399.cn/console/doc#/h5mini/api/base
 
     // 更多接口请参考 https://github.com/dsy4567/4399-on-vscode/wiki/本地服务器相关
 </script>
