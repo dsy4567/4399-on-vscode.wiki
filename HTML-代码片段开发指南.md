@@ -20,6 +20,10 @@ balalalalalalalalalala...
 
 */
 
+    __4399_on_vscode__.gameType // "flash" | "h5" | "other"，"other" 目前作用尚不明确
+    __4399_on_vscode__.userID // 已登录用户的 uid，未登录时为 0
+    __4399_on_vscode__.version // [0, 3, 5]
+
     fetch("/_4ov/openUrl/https://www.4399.com/"); // 打开链接
     fetch("/_4ov/openUrl/https://www.4399.com/flash/114514.htm"); // 直接启动游戏
     open("https://www.4399.com/"); // 4399 on vscode 已经帮你重写了这个函数, 等效于 fetch("/_4ov/openUrl/https://www.4399.com/")
@@ -44,6 +48,8 @@ balalalalalalalalalala...
             console.error(e);
             // 网络错误
         });
+
+    h5api // 仅部分 h5 小游戏支持，详见 https://open.4399.cn/console/doc#/h5mini/api/base
 
     // 更多接口请参考 https://github.com/dsy4567/4399-on-vscode/wiki/本地服务器相关
 </script>
